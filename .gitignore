@@ -1,0 +1,14 @@
+bin/
+obj/
+## .vs/
+## *.user
+## *.aps
+## *.sdf
+## *.opensdf
+## *.VC.db
+## *.VC.opendb
+third_party/
+## models/*.onnx
+## models/*.pt
+## *.cmsr
+## logs/
